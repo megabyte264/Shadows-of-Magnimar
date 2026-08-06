@@ -6,7 +6,7 @@
       {
         "id": "4904a34fa17d6979",
         "type": "tabs",
-        "dimension": 54.55737704918033,
+        "dimension": 50.09836065573771,
         "children": [
           {
             "id": "f8f4986c1d671c92",
@@ -40,7 +40,7 @@
       {
         "id": "e7e43c2605cb01d2",
         "type": "tabs",
-        "dimension": 45.442622950819676,
+        "dimension": 49.90163934426229,
         "children": [
           {
             "id": "e03d527f489a2f9b",
@@ -215,22 +215,23 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e03d527f489a2f9b",
+  "active": "a050816da6cc639e",
   "lastOpenFiles": [
+    "Districts/Beacon's Point/B1 The Wyrmwatch.md",
+    "Districts/Beacon's Point/B0 Beacon's Point.md",
     "Notes",
     "New folder",
     "Shadows-of-Magnimar",
     "Districts/Beacon's Point/B2 The Battle of Charda.md",
-    "Districts/Beacon's Point/B1 The Wyrmwatch.md",
     "Districts/Beacon's Point/B3 Outcast Fishery.md",
     "Districts/Beacon's Point/B4 Shipmaker's Guild.md",
     "Districts/Alabaster/A5 Serpent's Run.md",
     "Important People/Antholus Kaddren.md",
     "Districts/Alabaster/A2 Kaddren Villa.md",
-    "Districts/Beacon's Point/B0 Beacon's Point.md",
     "Districts/Alabaster/A1 Fort Indros.md",
     "Districts/Alabaster/A0 Alabaster District.md",
     "Districts/Alabaster/A11 Derexhi Villa.md",
@@ -264,7 +265,6 @@
     "ZoomMap/SVGs/fontawesome-free-6.4.0-web/svgs/brands",
     "ZoomMap/SVGs/fontawesome-free-6.4.0-web/svgs/regular",
     "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/regular.scss",
-    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/fontawesome.scss",
-    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/brands.scss"
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/fontawesome.scss"
   ]
 }
