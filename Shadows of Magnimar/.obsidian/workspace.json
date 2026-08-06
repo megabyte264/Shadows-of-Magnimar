@@ -1,0 +1,270 @@
+{
+  "main": {
+    "id": "67e389116cb3d3de",
+    "type": "split",
+    "children": [
+      {
+        "id": "4904a34fa17d6979",
+        "type": "tabs",
+        "dimension": 54.55737704918033,
+        "children": [
+          {
+            "id": "f8f4986c1d671c92",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "a050816da6cc639e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Districts/Beacon's Point/B0 Beacon's Point.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "B0 Beacon's Point"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "e7e43c2605cb01d2",
+        "type": "tabs",
+        "dimension": 45.442622950819676,
+        "children": [
+          {
+            "id": "e03d527f489a2f9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Districts/Beacon's Point/B1 The Wyrmwatch.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "B1 The Wyrmwatch"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6d9098c6b39ad3dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "10f71f87e7dd4db5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b837806845f9a938",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a8766de0f8343a20",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7281244b81267089",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 257.5
+  },
+  "right": {
+    "id": "8a88cfcde7cdd3d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "131fcc6f3e6f8cf2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab377217bd7b6409",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled"
+            }
+          },
+          {
+            "id": "ce4bb4c6b107a2cf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "d092dc61c073e19c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "803476d52c95684b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "fa65dc9895cd58fd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e03d527f489a2f9b",
+  "lastOpenFiles": [
+    "Notes",
+    "New folder",
+    "Shadows-of-Magnimar",
+    "Districts/Beacon's Point/B2 The Battle of Charda.md",
+    "Districts/Beacon's Point/B1 The Wyrmwatch.md",
+    "Districts/Beacon's Point/B3 Outcast Fishery.md",
+    "Districts/Beacon's Point/B4 Shipmaker's Guild.md",
+    "Districts/Alabaster/A5 Serpent's Run.md",
+    "Important People/Antholus Kaddren.md",
+    "Districts/Alabaster/A2 Kaddren Villa.md",
+    "Districts/Beacon's Point/B0 Beacon's Point.md",
+    "Districts/Alabaster/A1 Fort Indros.md",
+    "Districts/Alabaster/A0 Alabaster District.md",
+    "Districts/Alabaster/A11 Derexhi Villa.md",
+    "Important People/Alcaydian Indros.md",
+    "zzz_images/Pasted image 20260712162800.png",
+    "Districts/Alabaster/A12 Heidmarch Manor.md",
+    "Magnimar Map.md",
+    "Districts/Alabaster/A13 House of Lords.md",
+    "Districts/Naos/N0 Naos.md",
+    "Districts/Alabaster/A10 Versade Villa.md",
+    "Districts/Alabaster/A9 Valdemar Villa.md",
+    "Districts/Alabaster/A8 Mindurian Villa.md",
+    "Districts/Alabaster/A7 Scarnetti Villa.md",
+    "Districts/Alabaster/A6 Vanderale Villa.md",
+    "Districts/Alabaster/A4 Alabaster Park.md",
+    "Districts/Alabaster/A3 Nirodin Villa.md",
+    "Districts/Naos/N1 Osprey Club.md",
+    "Districts/Lowcleft/L0 Lowcleft.md",
+    "ZoomMap/SVGs/plain-dagger.svg",
+    "ZoomMap/SVGs/stone-bust.svg",
+    "ZoomMap/SVGs/park-bench.svg",
+    "ZoomMap/SVGs/flower-emblem.svg",
+    "ZoomMap/SVGs/greek-temple.svg",
+    "ZoomMap/SVGs/drama-masks.svg",
+    "ZoomMap/SVGs/arena.svg",
+    "ZoomMap/SVGs/capitol.svg",
+    "ZoomMap/SVGs/white-tower.svg",
+    "ZoomMap/SVGs/rpg-awesome-raw-master/Font",
+    "ZoomMap/SVGs/rpg-awesome-raw-master",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/svgs/solid",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/svgs/brands",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/svgs/regular",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/regular.scss",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/fontawesome.scss",
+    "ZoomMap/SVGs/fontawesome-free-6.4.0-web/scss/brands.scss"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_o4iv1u",
+      "x": 0.05368721092454228,
+      "y": 0.828780844699931,
+      "layer": "default",
+      "link": "A1 Fort Indros",
+      "iconKey": "white-tower",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_6mtvgx",
+      "x": 0.10277068182759898,
+      "y": 0.6847822131976583,
+      "layer": "default",
+      "link": "A2 Kaddren Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_p8800f",
+      "x": 0.14129727559485347,
+      "y": 0.6410648696835892,
+      "layer": "default",
+      "link": "A3 Nirodin Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_t9v94m",
+      "x": 0.23860671346059936,
+      "y": 0.6773042465439358,
+      "layer": "default",
+      "link": "A4 Alabaster Park",
+      "iconKey": "park-bench",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_a13fuo",
+      "x": 0.2525080617271345,
+      "y": 0.5605329211050408,
+      "layer": "default",
+      "link": "A5 Serpent's Run",
+      "iconKey": "arena",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_72nys4",
+      "x": 0.3474344113186172,
+      "y": 0.532346739102549,
+      "layer": "default",
+      "link": "A6 Vanderale Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_kptkrn",
+      "x": 0.38596100508587167,
+      "y": 0.5156651211827068,
+      "layer": "default",
+      "link": "A7 Scarnetti Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_3xb09n",
+      "x": 0.43362277057113496,
+      "y": 0.4949569058339372,
+      "layer": "default",
+      "link": "A8 Mindurian Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_y9czg0",
+      "x": 0.46817755054795085,
+      "y": 0.46159366999425294,
+      "layer": "default",
+      "link": "A9 Valdemar Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_d0b6hf",
+      "x": 0.5067041443152054,
+      "y": 0.44088545464548334,
+      "layer": "default",
+      "link": "A10 Versade Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_ixzzbw",
+      "x": 0.7140328241761007,
+      "y": 0.3896901444776919,
+      "layer": "default",
+      "link": "A11 Derexhi Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_5mup3r",
+      "x": 0.7696382172422412,
+      "y": 0.24128126781151002,
+      "layer": "default",
+      "link": "A12 Heidmarch Manor",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_vyr1jo",
+      "x": 0.853046306841452,
+      "y": 0.2458830934445699,
+      "layer": "default",
+      "link": "A13 House of Lords",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#ffffff",
+      "tooltipAlwaysOn": true
+    }
+  ],
+  "bases": [
+    "Alabaster.png"
+  ],
+  "overlays": [],
+  "activeBase": "Alabaster.png",
+  "measurement": {
+    "scales": {
+      "Alabaster.png": 1.714395908307764
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.714395908307764
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

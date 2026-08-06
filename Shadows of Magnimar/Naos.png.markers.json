@@ -1,0 +1,183 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_q97229",
+      "x": 0.1184158532975808,
+      "y": 0.7270946895855963,
+      "layer": "default",
+      "link": "N1 Osprey Club",
+      "iconKey": "drama-masks",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_yiunl7",
+      "x": 0.27925789935666495,
+      "y": 0.728520875215677,
+      "layer": "default",
+      "link": "N2 Cathedral of Abadar",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_clr02r",
+      "x": 0.22706629665586006,
+      "y": 0.8630577196532754,
+      "layer": "default",
+      "link": "N3 Kaijutsu Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_iwn4un",
+      "x": 0.26727327949309004,
+      "y": 0.8348853166838244,
+      "layer": "default",
+      "link": "N4 Deverin Villa",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_gujujw",
+      "x": 0.31271082925570776,
+      "y": 0.8247613002910925,
+      "layer": "default",
+      "link": "N5 House of Welcome",
+      "iconKey": "flower-emblem",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_gzlt3x",
+      "x": 0.36208047467085963,
+      "y": 0.8456420841011019,
+      "layer": "default",
+      "link": "N6 Defiant's Garden",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ilx0a6",
+      "x": 0.4857230379672135,
+      "y": 0.9184084519238616,
+      "layer": "default",
+      "link": "N7 Arvensoar",
+      "iconKey": "white-tower",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_zypuqu",
+      "x": 0.4708684543909731,
+      "y": 0.7266848914865033,
+      "layer": "default",
+      "link": "N8 Temple of Iomedae",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_84go5i",
+      "x": 0.49271343023838543,
+      "y": 0.7222556343146831,
+      "layer": "default",
+      "link": "N9 Founder's Flame",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_cyexhp",
+      "x": 0.5665494486026392,
+      "y": 0.6823923197683017,
+      "layer": "default",
+      "link": "N10 The Guardians",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ge9k7z",
+      "x": 0.5241701954586593,
+      "y": 0.48687225318366895,
+      "layer": "default",
+      "link": "N11 Bastion of the Nail",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_g05dud",
+      "x": 0.5386321110806176,
+      "y": 0.4060343060789166,
+      "layer": "default",
+      "link": "N12 Boria's",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    },
+    {
+      "type": "pin",
+      "id": "marker_gilt8m",
+      "x": 0.39384144472008287,
+      "y": 0.28785105686624174,
+      "layer": "default",
+      "link": "N13 Triodea",
+      "iconKey": "drama-masks",
+      "tooltip": "",
+      "iconColor": "#ffc31f"
+    }
+  ],
+  "bases": [
+    "Naos.png"
+  ],
+  "overlays": [],
+  "activeBase": "Naos.png",
+  "measurement": {
+    "scales": {
+      "Naos.png": 1.9099987934367146
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.9099987934367146
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

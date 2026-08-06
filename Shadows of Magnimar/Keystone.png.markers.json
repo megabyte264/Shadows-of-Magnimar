@@ -1,0 +1,150 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_bwpo5r",
+      "x": 0.15047758156048088,
+      "y": 0.19215400108783695,
+      "layer": "default",
+      "link": "K1 Our Lady of Blessed Waters",
+      "iconKey": "park-bench",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_pvuhtv",
+      "x": 0.21186015832180483,
+      "y": 0.20418149990151624,
+      "layer": "default",
+      "link": "K2 Deadeye Lodge",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ke2ipj",
+      "x": 0.3324588679587589,
+      "y": 0.2130713903290183,
+      "layer": "default",
+      "link": "K3 Dome of the Savored Sting",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_nz00kp",
+      "x": 0.3996186284152663,
+      "y": 0.1979062831291618,
+      "layer": "default",
+      "link": "K4 Founder's Honor",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_233x13",
+      "x": 0.12845206872259407,
+      "y": 0.3051079029902164,
+      "layer": "default",
+      "link": "K5 Stone of the Seers",
+      "iconKey": "book",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_nq7o8j",
+      "x": 0.28263065858780184,
+      "y": 0.3647224623275833,
+      "layer": "default",
+      "link": "K6 Church of Pharasma",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_77h804",
+      "x": 0.0825956731420756,
+      "y": 0.41701593543053683,
+      "layer": "default",
+      "link": "K7 Aquaretum",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_kv7tot",
+      "x": 0.18971269274685248,
+      "y": 0.7297507679351224,
+      "layer": "default",
+      "link": "K8 The Burn",
+      "iconKey": "plain-dagger",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_53a0um",
+      "x": 0.14036751009390985,
+      "y": 0.9022993658259446,
+      "layer": "default",
+      "link": "K9 Varisian Council",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    },
+    {
+      "type": "pin",
+      "id": "marker_lg1c52",
+      "x": 0.20897156647421303,
+      "y": 0.938904796998012,
+      "layer": "default",
+      "link": "K10 Cynosure Tower",
+      "iconKey": "greek-temple",
+      "tooltip": "",
+      "iconColor": "#8300b3"
+    }
+  ],
+  "bases": [
+    "Keystone.png"
+  ],
+  "overlays": [],
+  "activeBase": "Keystone.png",
+  "measurement": {
+    "scales": {
+      "Keystone.png": 1.3493547733016313
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.3493547733016313
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

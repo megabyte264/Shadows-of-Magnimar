@@ -1,0 +1,89 @@
+{
+  "cascadeColors": false,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "sFswi4Eh7rBwe8_dfZGMd",
+      "name": "",
+      "value": "#ffffff"
+    },
+    {
+      "id": "2v-KcUVJFHGx11zukb82P",
+      "name": "",
+      "value": "#4955fd"
+    },
+    {
+      "id": "xPm1lPT_E6ISmkKS4dgqE",
+      "name": "",
+      "value": "#ffc800"
+    },
+    {
+      "id": "9HOxVoWLm8-P0UgG0srr5",
+      "name": "",
+      "value": "#ff6600"
+    },
+    {
+      "id": "IellG206pZbiUlwnBdrtV",
+      "name": "",
+      "value": "#1aff71"
+    },
+    {
+      "id": "UDHFo8Qq3SWc5bIIeItVV",
+      "name": "",
+      "value": "#c14dff"
+    },
+    {
+      "id": "XrA2ufefsscd67kc14ZOe",
+      "name": "",
+      "value": "#724222"
+    },
+    {
+      "id": "bnP77wzPNrPgORHlfrphw",
+      "name": "",
+      "value": "#ff0000"
+    },
+    {
+      "id": "paRw_0tjm5Q4_gphhbwx3",
+      "name": "",
+      "value": "#000000"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "Districts/Alabaster",
+      "color": "sFswi4Eh7rBwe8_dfZGMd"
+    },
+    {
+      "path": "Districts/Beacon's Point",
+      "color": "XrA2ufefsscd67kc14ZOe"
+    },
+    {
+      "path": "Districts/Capital",
+      "color": "2v-KcUVJFHGx11zukb82P"
+    },
+    {
+      "path": "Districts/Dockway",
+      "color": "IellG206pZbiUlwnBdrtV"
+    },
+    {
+      "path": "Districts/Keystone",
+      "color": "UDHFo8Qq3SWc5bIIeItVV"
+    },
+    {
+      "path": "Districts/Lowcleft",
+      "color": "9HOxVoWLm8-P0UgG0srr5"
+    },
+    {
+      "path": "Districts/Naos",
+      "color": "xPm1lPT_E6ISmkKS4dgqE"
+    },
+    {
+      "path": "Districts/Ordellia",
+      "color": "bnP77wzPNrPgORHlfrphw"
+    },
+    {
+      "path": "Districts/Underbridge",
+      "color": "paRw_0tjm5Q4_gphhbwx3"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_l6kdak",
+      "x": 0.41217497610276654,
+      "y": 0.3166361625528659,
+      "layer": "default",
+      "link": "O1 Seven's Sawmill",
+      "iconKey": "factory",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_phva6h",
+      "x": 0.1269987459492745,
+      "y": 0.6169052851100246,
+      "layer": "default",
+      "link": "O2 Red Kestrel Imports",
+      "iconKey": "factory",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_r0a1sa",
+      "x": 0.24178416449295023,
+      "y": 0.8078810488820107,
+      "layer": "default",
+      "link": "O3 Billivin's Benevolent Balms and Effulgent Elixirs",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ugc180",
+      "x": 0.3867553678439595,
+      "y": 0.530045826286019,
+      "layer": "default",
+      "link": "O4 Embassy Building",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_mmvnm0",
+      "x": 0.44077203539392446,
+      "y": 0.5110632955496469,
+      "layer": "default",
+      "link": "O5 Rose and Rake",
+      "iconKey": "drama-masks",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_uzur05",
+      "x": 0.4943915215648457,
+      "y": 0.6146043722934947,
+      "layer": "default",
+      "link": "O6 Mistress of Angels",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_8kogb7",
+      "x": 0.5579405422118634,
+      "y": 0.43053134697109857,
+      "layer": "default",
+      "link": "O7 Pug's Contraptions",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#ff0000"
+    }
+  ],
+  "bases": [
+    "Ordellia.png"
+  ],
+  "overlays": [],
+  "activeBase": "Ordellia.png",
+  "measurement": {
+    "scales": {
+      "Ordellia.png": 1.1307134255796516
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.1307134255796516
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

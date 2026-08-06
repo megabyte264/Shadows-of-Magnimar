@@ -1,0 +1,193 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_ug6n3v",
+      "x": 0.23362295102309846,
+      "y": 0.5334889095282924,
+      "layer": "default",
+      "link": "D1 The Old Fang",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_8vlodo",
+      "x": 0.2993339490706657,
+      "y": 0.5174872688685553,
+      "layer": "default",
+      "link": "D2 Eyes of the Hawk",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_3yj6qo",
+      "x": 0.34934408917766374,
+      "y": 0.4298993410468362,
+      "layer": "default",
+      "link": "D3 No-Horn",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_4z2ljz",
+      "x": 0.3638819206041166,
+      "y": 0.5090653527318516,
+      "layer": "default",
+      "link": "D4 Carent's Camp",
+      "iconKey": "plain-dagger",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_cheddp",
+      "x": 0.35341774027368905,
+      "y": 0.5808566512257863,
+      "layer": "default",
+      "link": "D5 Bazaar of Sails",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_tncbhv",
+      "x": 0.3569037615194192,
+      "y": 0.700242849035027,
+      "layer": "default",
+      "link": "D6 Captain's Club",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_nythsx",
+      "x": 0.549966162862714,
+      "y": 0.516645077254885,
+      "layer": "default",
+      "link": "D8 The Bronze House",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_s31r9g",
+      "x": 0.5575258352044695,
+      "y": 0.5924423224852188,
+      "layer": "default",
+      "link": "D9 Impound Yard",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_21zeml",
+      "x": 0.7133713880960448,
+      "y": 0.8400466569043094,
+      "layer": "default",
+      "link": "D10 Merchant's Guildhall",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_qxeahj",
+      "x": 0.5365913579503774,
+      "y": 0.8552061059503762,
+      "layer": "default",
+      "link": "D11 The Fifth Wind",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#1fff75"
+    },
+    {
+      "type": "pin",
+      "id": "marker_51907q",
+      "x": 0.4458752898493111,
+      "y": 0.7330883219681715,
+      "layer": "default",
+      "link": "D12 Outcast's Cove",
+      "iconKey": "pinRed",
+      "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_w3vffh",
+      "x": 0.48130625691306483,
+      "y": 0.49573076752730927,
+      "layer": "default",
+      "link": "D7 The Shucked Oyster",
+      "iconKey": "flower-emblem",
+      "tooltip": "",
+      "tooltipAlwaysOn": true,
+      "iconColor": "#1fff75"
+    }
+  ],
+  "bases": [
+    "Dockway.png"
+  ],
+  "overlays": [],
+  "activeBase": "Dockway.png",
+  "measurement": {
+    "scales": {
+      "Dockway.png": 1.6450743862533352
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.6450743862533352
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": [],
+  "deleted": [
+    {
+      "id": "undo_0tdkwe",
+      "label": "Delete pin",
+      "createdAt": "2026-06-11T19:35:48.302Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_iapegd",
+          "x": 0.48018457201574,
+          "y": 0.49895905336780705,
+          "layer": "default",
+          "link": "D7 The Shucked Oyster",
+          "iconKey": "pinRed",
+          "tooltip": ""
+        },
+        "index": 6
+      }
+    }
+  ]
+}

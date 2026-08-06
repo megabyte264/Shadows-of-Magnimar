@@ -1,0 +1,128 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_1lg7sw",
+      "x": 0.21135014132371444,
+      "y": 0.87411588020566,
+      "layer": "default",
+      "link": "C1 Irespan",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_p8ujjf",
+      "x": 0.27732196838289974,
+      "y": 0.7216228832901375,
+      "layer": "default",
+      "link": "C2 Golemworks",
+      "iconKey": "factory",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_f7qht2",
+      "x": 0.3236333171794139,
+      "y": 0.732379650707415,
+      "layer": "default",
+      "link": "C3 Cenotaph",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_4iqgvh",
+      "x": 0.4153822157385458,
+      "y": 0.643161756246466,
+      "layer": "default",
+      "link": "C4 Founder's Archive and Museum of Ages",
+      "iconKey": "book",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_7k8gff",
+      "x": 0.4315474978656309,
+      "y": 0.787428989842894,
+      "layer": "default",
+      "link": "C5 Indros cul Vydrarch",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_p66zqn",
+      "x": 0.45645077033168097,
+      "y": 0.7292158955846862,
+      "layer": "default",
+      "link": "C6 Pediment Building",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_pr7xze",
+      "x": 0.4800433442468863,
+      "y": 0.6621442869828381,
+      "layer": "default",
+      "link": "C7 Usher's Hall",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    },
+    {
+      "type": "pin",
+      "id": "marker_7ykpxy",
+      "x": 0.5757243384585524,
+      "y": 0.5210408085091388,
+      "layer": "default",
+      "link": "C8 Lord-Mayor's Menagerie",
+      "iconKey": "park-bench",
+      "tooltip": "",
+      "iconColor": "#5258f4"
+    }
+  ],
+  "bases": [
+    "Capital.png"
+  ],
+  "overlays": [],
+  "activeBase": "Capital.png",
+  "measurement": {
+    "scales": {
+      "Capital.png": 2.13413346901988
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 2.13413346901988
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

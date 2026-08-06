@@ -1,0 +1,128 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_n1oe9r",
+      "x": 0.12943457788149856,
+      "y": 0.2400543227449499,
+      "layer": "default",
+      "link": "L1 Matador's Lodge",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_evhidf",
+      "x": 0.24103926290208752,
+      "y": 0.217148917170929,
+      "layer": "default",
+      "link": "L2 The Fish Tank",
+      "iconKey": "plain-dagger",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_nl7dsj",
+      "x": 0.3636850531252481,
+      "y": 0.2590701311460239,
+      "layer": "default",
+      "link": "L3 Gilded Cage",
+      "iconKey": "flower-emblem",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_h5beoy",
+      "x": 0.13570115110457975,
+      "y": 0.5144870121695403,
+      "layer": "default",
+      "link": "L4 The Fancy Reefclaw",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_qol2lc",
+      "x": 0.35622484690729433,
+      "y": 0.49071725166819785,
+      "layer": "default",
+      "link": "L5 The Courtesan and Unicorn",
+      "iconKey": "flower-emblem",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_v6bvd0",
+      "x": 0.27893711048929287,
+      "y": 0.6644525920598283,
+      "layer": "default",
+      "link": "L6 The Dreaming Dryad",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ozfmai",
+      "x": 0.2714769042713391,
+      "y": 0.7833013945665406,
+      "layer": "default",
+      "link": "L7 Mapstone Monument",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    },
+    {
+      "type": "pin",
+      "id": "marker_c46tmw",
+      "x": 0.5108003197432973,
+      "y": 0.8727621295443206,
+      "layer": "default",
+      "link": "L8 The Celwynvian Charge",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#ff7300"
+    }
+  ],
+  "bases": [
+    "Lowcleft.png"
+  ],
+  "overlays": [],
+  "activeBase": "Lowcleft.png",
+  "measurement": {
+    "scales": {
+      "Lowcleft.png": 1.1443647006712871
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.1443647006712871
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

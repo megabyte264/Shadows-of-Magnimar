@@ -1,0 +1,128 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_kt6enj",
+      "x": 0.3108586880187174,
+      "y": 0.8824444057260189,
+      "layer": "default",
+      "link": "U1 The Gull",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_1hhodi",
+      "x": 0.29952663973965893,
+      "y": 0.7780048385146335,
+      "layer": "default",
+      "link": "U2 Friendly Merchant",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_0flfxz",
+      "x": 0.13469684658971762,
+      "y": 0.5318258586592256,
+      "layer": "default",
+      "link": "U3 The Rat",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_vrl1la",
+      "x": 0.20268913626406843,
+      "y": 0.5348098462938365,
+      "layer": "default",
+      "link": "U4 Swift Dolphin Warehouse",
+      "iconKey": "factory",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_15mqu5",
+      "x": 0.30364738456840745,
+      "y": 0.35875457585178727,
+      "layer": "default",
+      "link": "U5 The Harpy",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_tc71ps",
+      "x": 0.3767906052786939,
+      "y": 0.476622087418922,
+      "layer": "default",
+      "link": "U6 The Shadow Clock",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_5hhoh7",
+      "x": 0.4880507156549042,
+      "y": 0.686993215658998,
+      "layer": "default",
+      "link": "U7 The Gecko",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    },
+    {
+      "type": "pin",
+      "id": "marker_f6gwif",
+      "x": 0.4687247566740369,
+      "y": 0.5948720204104428,
+      "layer": "default",
+      "link": "U8 Shrine of Sarenrae",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#000000"
+    }
+  ],
+  "bases": [
+    "Underbridge.png"
+  ],
+  "overlays": [],
+  "activeBase": "Underbridge.png",
+  "measurement": {
+    "scales": {
+      "Underbridge.png": 1.0882684181509017
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.0882684181509017
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

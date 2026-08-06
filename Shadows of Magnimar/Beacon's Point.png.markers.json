@@ -1,0 +1,142 @@
+{
+  "size": {
+    "w": 1050,
+    "h": 725
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_33p91a",
+      "x": 0.04081038669675669,
+      "y": 0.4777000597099626,
+      "layer": "default",
+      "link": "B1 The Wyrmwatch",
+      "iconKey": "white-tower",
+      "tooltip": "",
+      "iconColor": "#663100",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_pad3m2",
+      "x": 0.1399266274796092,
+      "y": 0.4951231337524172,
+      "layer": "default",
+      "link": "B2 The Battle of Charda",
+      "iconKey": "stone-bust",
+      "tooltip": "",
+      "iconColor": "#663100",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_vxxraq",
+      "x": 0.18214448994202845,
+      "y": 0.40804052089890047,
+      "layer": "default",
+      "link": "B3 Outcast Fishery",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#663100",
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_prnwkn",
+      "x": 0.2161775533113547,
+      "y": 0.2943064912459053,
+      "layer": "default",
+      "link": "B4 Shipmaker's Guild",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "iconColor": "#663100"
+    },
+    {
+      "type": "pin",
+      "id": "marker_wfp26z",
+      "x": 0.24583472942131862,
+      "y": 0.1957700724464714,
+      "layer": "default",
+      "link": "B5 Harbormaster",
+      "iconKey": "shop",
+      "tooltip": "",
+      "iconColor": "#663100"
+    },
+    {
+      "type": "pin",
+      "id": "marker_r8s4nj",
+      "x": 0.3074751346694789,
+      "y": 0.3178878564286758,
+      "layer": "default",
+      "link": "B6 Jaijarko Castle",
+      "iconKey": "house",
+      "tooltip": "",
+      "iconColor": "#663100"
+    },
+    {
+      "type": "pin",
+      "id": "marker_mfw2r0",
+      "x": 0.32634522232280755,
+      "y": 0.4928018875675219,
+      "layer": "default",
+      "link": "B7 Lost Lane",
+      "iconKey": "plain-dagger",
+      "tooltip": "",
+      "iconColor": "#663100"
+    },
+    {
+      "type": "pin",
+      "id": "marker_818rh4",
+      "x": 0.3932338022541245,
+      "y": 0.7869425278892019,
+      "layer": "default",
+      "link": "B8 Washers' Row",
+      "iconKey": "factory",
+      "tooltip": "",
+      "iconColor": "#663100"
+    },
+    {
+      "type": "pin",
+      "id": "marker_bsfy7m",
+      "x": 0.46743489385474013,
+      "y": 0.7026391473607975,
+      "layer": "default",
+      "link": "B9 The Pig",
+      "iconKey": "beer",
+      "tooltip": "",
+      "iconColor": "#663100"
+    }
+  ],
+  "bases": [
+    "Beacon's Point.png"
+  ],
+  "overlays": [],
+  "activeBase": "Beacon's Point.png",
+  "measurement": {
+    "scales": {
+      "Beacon's Point.png": 1.4690903550085035
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "ft",
+    "metersPerPixel": 1.4690903550085035
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}
