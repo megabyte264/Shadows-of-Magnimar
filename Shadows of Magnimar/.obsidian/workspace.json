@@ -48,12 +48,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Organizations/Pathfinder Society.md",
+                "file": "Magnimar Map.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pathfinder Society"
+              "title": "Magnimar Map"
             }
           }
         ]
@@ -223,6 +223,7 @@
   },
   "active": "e03d527f489a2f9b",
   "lastOpenFiles": [
+    "Organizations/Pathfinder Society.md",
     "Districts/Alabaster/A12 Heidmarch Manor.md",
     "Important People/Senovis Vanderale.md",
     "Important People/Sheila Heidmarch.md",
@@ -233,7 +234,6 @@
     "Important People/Urtilia Mendion Scarnetti.md",
     "Important People/Vanns Wynmerd.md",
     "Important People/Zimandi Kaddren.md",
-    "Organizations/Pathfinder Society.md",
     "Organizations/Derexhi Scions.md",
     "Magnimar Map.md",
     "Districts/Beacon's Point/B1 The Wyrmwatch.md",
