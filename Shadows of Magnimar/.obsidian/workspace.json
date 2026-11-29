@@ -48,12 +48,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Districts/Alabaster/A13 House of Lords.md",
+                "file": "Organizations/Sczarni gangs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A13 House of Lords"
+              "title": "Sczarni gangs"
             }
           }
         ]
@@ -223,10 +223,11 @@
   },
   "active": "e03d527f489a2f9b",
   "lastOpenFiles": [
+    "Magnimar Map.md",
+    "Districts/Alabaster/A13 House of Lords.md",
     "Districts/Alabaster/A11 Derexhi Villa.md",
     "Organizations/Derexhi Scions.md",
     "Organizations/Pathfinder Society.md",
-    "Magnimar Map.md",
     "Districts/Alabaster/A12 Heidmarch Manor.md",
     "Important People/Senovis Vanderale.md",
     "Important People/Sheila Heidmarch.md",
@@ -252,7 +253,6 @@
     "Districts/Alabaster/A0 Alabaster District.md",
     "Important People/Alcaydian Indros.md",
     "zzz_images/Pasted image 20260712162800.png",
-    "Districts/Alabaster/A13 House of Lords.md",
     "ZoomMap/SVGs/plain-dagger.svg",
     "ZoomMap/SVGs/stone-bust.svg",
     "ZoomMap/SVGs/park-bench.svg",
