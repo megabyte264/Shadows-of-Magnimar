@@ -48,12 +48,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Magnimar Map.md",
+                "file": "Organizations/Derexhi Scions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Magnimar Map"
+              "title": "Derexhi Scions"
             }
           }
         ]
@@ -223,6 +223,7 @@
   },
   "active": "e03d527f489a2f9b",
   "lastOpenFiles": [
+    "Magnimar Map.md",
     "Districts/Beacon's Point/B1 The Wyrmwatch.md",
     "Districts/Beacon's Point/B0 Beacon's Point.md",
     "Notes",
@@ -240,7 +241,6 @@
     "Important People/Alcaydian Indros.md",
     "zzz_images/Pasted image 20260712162800.png",
     "Districts/Alabaster/A12 Heidmarch Manor.md",
-    "Magnimar Map.md",
     "Districts/Alabaster/A13 House of Lords.md",
     "Districts/Naos/N0 Naos.md",
     "Districts/Alabaster/A10 Versade Villa.md",
