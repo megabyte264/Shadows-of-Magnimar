@@ -7,7 +7,7 @@
     {
       "id": "default",
       "name": "Default",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
@@ -19,79 +19,79 @@
     {
       "id": "layer_2xoqtg",
       "name": "Houses",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_7ewxl8",
       "name": "Military",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_26ogkn",
       "name": "Parks",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_v5awhx",
       "name": "Entertainment",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_0tlj6k",
       "name": "Government",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_zaaaej",
       "name": "Guilds",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_97l4zv",
       "name": "Businesses",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_n8tyrt",
       "name": "Landmarks",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_01axr9",
       "name": "Gangs",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_5u7doz",
       "name": "Brothels",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_cez0ly",
       "name": "Taverns",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_byiur9",
       "name": "Temples",
-      "visible": false,
+      "visible": true,
       "locked": false
     },
     {
       "id": "layer_lvg161",
       "name": "Schools",
-      "visible": false,
+      "visible": true,
       "locked": false
     }
   ],
