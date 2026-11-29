@@ -1202,8 +1202,8 @@
     {
       "type": "pin",
       "id": "marker_4tgjqf",
-      "x": 0.5546199983524382,
-      "y": 0.6326378405754446,
+      "x": 0.5375266365390997,
+      "y": 0.6232284711176558,
       "layer": "layer_xsl064",
       "link": "B0 Beacon's Point",
       "iconKey": "pinRed",
